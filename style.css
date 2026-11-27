@@ -1,0 +1,22 @@
+.stApp {
+    background: #F1F5F9;
+}
+
+[data-testid="stSidebar"] {
+    background: #102A43;
+}
+
+.stButton > button {
+    background-color: #D4AF37;
+    color: #102A43;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+div[data-testid="stMetric"] {
+    background: #FFFFFF;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #DCE4EC;
+}
