@@ -1,22 +1,55 @@
+
+/* WALFAANAA CENTRAL BRAND THEME */
+
 .stApp {
     background: #F1F5F9;
+    color: #102A43;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
 }
 
 [data-testid="stSidebar"] {
     background: #102A43;
 }
 
-.stButton > button {
-    background-color: #D4AF37;
-    color: #102A43;
-    border-radius: 10px;
-    border: none;
-    font-weight: bold;
+[data-testid="stSidebar"] * {
+    color: #FFFFFF;
 }
 
-div[data-testid="stMetric"] {
+h1, h2, h3 {
+    color: #102A43;
+    font-weight: 700;
+}
+
+.stButton > button {
+    background: #D4AF37;
+    color: #102A43;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 10px 22px;
+}
+
+.stButton > button:hover {
+    background: #B89428;
+    color: #FFFFFF;
+    border: none;
+}
+
+[data-testid="stMetric"] {
     background: #FFFFFF;
     padding: 18px;
     border-radius: 12px;
     border: 1px solid #DCE4EC;
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+hr {
+    border-color: #DCE4EC;
 }
